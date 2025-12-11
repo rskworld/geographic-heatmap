@@ -1,0 +1,20 @@
+# Geographic Heatmap with Plotly - Requirements
+# Author: RSK World
+# Website: https://rskworld.in
+# Email: help@rskworld.in
+# Phone: +91 93305 39277
+
+# Core dependencies
+pandas>=1.3.0
+numpy>=1.21.0
+plotly>=5.0.0
+geopandas>=0.10.0
+shapely>=1.8.0
+scipy>=1.7.0
+jupyter>=1.0.0
+notebook>=6.4.0
+
+# Advanced features (optional but recommended)
+scikit-learn>=1.0.0  # For clustering analysis
+kaleido>=0.2.1  # For image export (PNG, PDF, SVG)
+

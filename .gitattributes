@@ -1,0 +1,38 @@
+# Geographic Heatmap Project - .gitattributes
+# Author: RSK World
+# Website: https://rskworld.in
+# Email: help@rskworld.in
+# Phone: +91 93305 39277
+
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Python files
+*.py text eol=lf
+
+# Jupyter Notebooks
+*.ipynb text eol=lf
+
+# Markdown files
+*.md text eol=lf
+
+# CSV files
+*.csv text eol=lf
+
+# HTML files
+*.html text eol=lf
+
+# Configuration files
+*.txt text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+
+# Binary files
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary
+*.zip binary
+
